@@ -1,0 +1,45 @@
+{
+  "username": "ZynixTz",
+  "name": "ZYNIX TZ",
+  "role": "Website Developer · App Developer · UI/UX Designer",
+  "location": "Dar es Salaam, Tanzania",
+  "photo": "profile/assets/photo.jpg",
+  "photoCrop": { "left": 85, "top": 180, "size": 260 },
+  "photoMask": [{ "left": 298, "top": 262, "width": 70, "height": 110 }],
+  "about": [
+    { "message": "Iam continuing on developing website", "date": "now" },
+    { "message": "Creating mobile app user interface UI", "date": "" },
+    { "message": "Protecting against cyber attacks", "date": "" },
+    { "message": "I started on 2024", "date": "2024" }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "PostgreSQL", "icon": "siPostgresql" },
+    { "name": "Vite", "icon": "siVite" },
+    { "name": "Tailwind CSS", "icon": "siTailwindcss" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "Express.js", "icon": "siExpress" },
+    { "name": "Figma", "icon": "siFigma" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "Next.js", "icon": "siNextdotjs" },
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "Docker", "icon": "siDocker" },
+    { "name": "Vercel", "icon": "siVercel" },
+    { "name": "Java", "icon": "siOpenjdk" },
+    { "name": "MongoDB", "icon": "siMongodb" },
+    { "name": "Flutter", "icon": "siFlutter" }
+  ],
+  "projects": [
+    { "name": "REPO-1", "url": "https://github.com/ZynixTz/REPO-1", "description": "One sentence about this project goes here.", "language": "JavaScript", "tags": ["web", "node", "api"] },
+    { "name": "REPO-2", "url": "https://github.com/ZynixTz/REPO-2", "description": "One sentence about this project goes here.", "language": "TypeScript", "tags": ["react", "ui"] },
+    { "name": "REPO-3", "url": "https://github.com/ZynixTz/REPO-3", "description": "One sentence about this project goes here.", "language": "Dart", "tags": ["flutter", "mobile"] },
+    { "name": "REPO-4", "url": "https://github.com/ZynixTz/REPO-4", "description": "One sentence about this project goes here.", "language": "Python", "tags": ["python", "automation", "security"] }
+  ],
+  "links": [
+    { "label": "Instagram", "url": "", "icon": "siInstagram" },
+    { "label": "GitHub", "url": "https://github.com/ZynixTz", "icon": "siGithub" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/chris-njuka-8906563a3/", "icon": "custom:linkedin" },
+    { "label": "Email", "url": "mailto:cnjuka99@gmail.com", "icon": "siGmail" }
+  ]
+}
